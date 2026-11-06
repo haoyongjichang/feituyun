@@ -9,8 +9,8 @@
 
 ## 📌 官方注册入口（专属优惠）
 👉 点击注册获取套餐订阅：  
-[飞兔云机场官网](https://a.wwaann.com/?s=chaoyue)
-如果访问不了，可以[点击此处](https://wwaann.com/)查看其他可用机场。
+[飞兔云机场官网](https://a.ggddxx.com/?s=chaoyue)
+如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。
 
 ---
 
@@ -104,8 +104,8 @@ VPN机场 / Clash订阅 / V2Ray节点 / Shadowrocket节点 / 翻墙工具 / Chat
 ## 🚀 立即体验高速网络
 
 👉 飞兔云机场注册入口：  
-[飞兔云机场官网](https://a.wwaann.com/?s=chaoyue)
-如果访问不了，可以[点击此处](https://wwaann.com/)查看其他可用机场。
+[飞兔云机场官网](https://a.ggddxx.com/?s=chaoyue)
+如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。
 
 
 
